@@ -1,0 +1,8 @@
+column_name,data_type,sample_value,nullable,description
+session_id,string,S0192,No,Identifier for the customer-support session; may repeat across turns.
+turn_id,integer,9,No,Turn number within a support conversation/session.
+intent,category/string,returns,No,"Intent category associated with the turn (e.g., billing, technical, product_info, complaint, shipping, returns, account)."
+confidence_score,float,0.813,No,Confidence score associated with intent/turn; expected to be on a 0–1 scale.
+escalated,integer/binary,0,No,"Whether the turn was escalated to a human agent (1=yes, 0=no)."
+satisfaction_score,integer/ordinal,4,No,Customer satisfaction score; observed scale is 1–5.
+response_time_ms,integer,713,No,Response time in milliseconds.

@@ -1,0 +1,11 @@
+faq_id,category,question,answer,keywords
+F001,shipping,Where is my order?,"Please check the order-tracking page using your order number. If tracking has not updated for 48 hours, contact support with the order number.",order tracking delivery shipment package
+F002,returns,How do I return an item?,"Review the return window and eligibility on the returns page, then start a return using your order number. Keep the item and packaging until the return is approved.",return refund exchange item
+F003,billing,Why was I charged twice?,Please do not share full payment details here. Check your transaction history and contact billing support with the dates and amounts if a duplicate charge appears.,billing payment charge invoice duplicate
+F004,account,How do I reset my password?,Use the official password-reset page. Support will never ask you to share your password or one-time verification code.,account login password reset sign in
+F005,technical,The app is not working.,"Try updating the app, restarting it, and checking the service-status page. If the issue persists, share the app version and a brief description with technical support.",technical error app crash bug not working
+F006,product_info,What are the product specifications?,"Check the official product page for current specifications, compatibility, and warranty details. If you share the product name, I can help locate the relevant FAQ.",product specification features compatibility warranty
+F007,complaint,How do I make a complaint?,I’m sorry this has been frustrating. I can summarize the issue for a human support agent. Please avoid sharing sensitive personal or payment information.,complaint unhappy issue dissatisfied human agent
+F008,shipping,My delivery is late.,"Check the latest tracking status first. If the estimated delivery date has passed, contact support with the order number for an update.",late delivery delayed shipping
+F009,returns,When will my refund arrive?,"Refund timelines depend on the payment provider and return status. Check the refund status page; if the stated timeframe has passed, contact billing support.",refund money return status
+F010,account,Can I delete my account?,Use account settings or contact support to request account deletion and confirm any applicable data-retention requirements.,delete account privacy personal data

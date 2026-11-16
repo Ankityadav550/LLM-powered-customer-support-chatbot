@@ -1,0 +1,27 @@
+{
+  "rows": 500,
+  "columns": 7,
+  "missing_values": {
+    "session_id": 0,
+    "turn_id": 0,
+    "intent": 0,
+    "confidence_score": 0,
+    "escalated": 0,
+    "satisfaction_score": 0,
+    "response_time_ms": 0
+  },
+  "duplicate_rows": 0,
+  "mean_response_time_ms": 2551.99,
+  "median_response_time_ms": 2558.0,
+  "mean_satisfaction": 3.096,
+  "escalation_rate": 0.07,
+  "intent_counts": {
+    "billing": 85,
+    "technical": 80,
+    "product_info": 73,
+    "complaint": 71,
+    "shipping": 65,
+    "returns": 63,
+    "account": 63
+  }
+}

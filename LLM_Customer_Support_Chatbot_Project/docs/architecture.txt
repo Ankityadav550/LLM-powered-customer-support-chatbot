@@ -1,0 +1,1 @@
+System block diagram and Level-0 flow are provided in architecture.mmd (Mermaid). Render with a Mermaid-compatible viewer. The dataset analysis path is separate from live question answering because the provided CSV contains metrics/labels but no historical query/response text.

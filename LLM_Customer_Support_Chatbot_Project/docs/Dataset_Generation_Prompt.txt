@@ -1,0 +1,26 @@
+Dataset Generation Prompt
+Project: LLM-Powered Customer Support Chatbot with Memory
+Domain : LLM / Python
+────────────────────────────────────────────────────────────
+
+USE THIS PROMPT WITH ChatGPT / Claude / Gemini to generate additional rows:
+
+"Generate 3,000 synthetic support conversations across 10 product categories with realistic intent distribution and escalation triggers"
+
+────────────────────────────────────────────────────────────
+ADDITIONAL INSTRUCTIONS FOR AI TOOL:
+- Generate the result as a CSV with the exact same columns as dataset.csv
+- Use realistic value ranges (not all zeros or random text)
+- Maintain consistent data types per column
+- Label anomalies / faults at approx 2-5% of rows (if applicable)
+- Ensure timestamps are sequential and formatted as YYYY-MM-DD HH:MM:SS
+
+COLUMNS in dataset.csv:
+session_id, turn_id, intent, confidence_score, escalated, satisfaction_score, response_time_ms
+
+CURRENT ROW COUNT: 500 rows
+SUGGESTED ADDITIONAL ROWS TO GENERATE: 4500 (to reach 5,000 total)
+
+────────────────────────────────────────────────────────────
+ETHICAL NOTE:
+LLM chatbots must disclose AI identity to users. Do not use for sensitive personal decisions. Implement content filtering for harmful outputs.

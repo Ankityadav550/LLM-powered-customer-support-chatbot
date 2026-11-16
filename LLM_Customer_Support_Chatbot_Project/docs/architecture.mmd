@@ -1,0 +1,11 @@
+flowchart TD
+    U[Customer / Streamlit UI] --> S[Session Memory]
+    S --> R[Intent Router]
+    R --> G{Safety / Escalation Rules}
+    G -->|Escalate| H[Human Support Recommendation]
+    G -->|Safe request| V[TF-IDF FAQ Retriever]
+    V --> K[(FAQ Knowledge Base CSV)]
+    V --> A[Grounded FAQ Answer + Source]
+    A --> UI[Response + Intent + Score]
+    H --> UI
+    D[(Support Metrics Dataset)] --> E[EDA + Evaluation]
