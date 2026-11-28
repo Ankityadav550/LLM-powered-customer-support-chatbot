@@ -380,6 +380,22 @@ class SupportChatbot:
                 "escalated": False,
             }
 
+        text = self._normalise(query)
+
+        if re.fullmatch(
+            r"(?:h+i+|hello|hey)(?:\s+there)?[.!]*",
+            text,
+        ):
+            return {
+                "response": (
+                    "Hi! How can I help you today? "
+                    "You can ask about billing, returns, shipping, "
+                    "account access, or technical issues."
+                ),
+                "intent": "greeting",
+                "escalated": False,
+            }
+
         if self._contains_sensitive_data(query):
             return {
                 "response": (
@@ -390,8 +406,6 @@ class SupportChatbot:
                 "intent": "security",
                 "escalated": False,
             }
-
-        text = self._normalise(query)
 
         if any(phrase in text for phrase in self.HUMAN_KEYWORDS):
             return {
